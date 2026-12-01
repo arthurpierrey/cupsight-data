@@ -1,6 +1,6 @@
 {
- "version": 17,
- "updated": "2026-10-12",
+ "version": 18,
+ "updated": "2026-12-01",
  "note": "Styles: ultralight (moderne/radical, ultra clair — ex. Substance, Datura, Picky Chemist), light (clair, inclut le style nordique CLASSIQUE type Wendelboe), modern (specialty équilibré), classic (traditionnel). Nordic (Wendelboe) ≠ ultralight. Classement conservateur — corrections bienvenues via PR. Fenêtres de repos (restDaysMin/Max, jours après torréfaction, référence FILTRE, une seule fenêtre pour toutes les méthodes — décision 2026-08-07) : restSource=published quand le torréfacteur la publie lui-même (verbatim), restSource=inferred quand elle est inférée du STYLE — médianes des fenêtres publiées du catalogue (modern 5-21, light 7-30, ultralight 10-28, classic 4-14, ce dernier sans donnée publiée ; la médiane light recalculée le 2026-09-06 sur les 23 fenêtres publiées donne 7-29, portée par Tanat, les fiches light plus anciennes gardent 7-30 en attendant un recalcul groupé). La machine s'est révélée NON prédictive (planchers Loring 3-21 j, même médiane que Probat) : roastMachine reste un fait documentaire, rien ne le lit. Présentation publique (CUP-537, 11/10/2026) : `about` est le paragraphe de la maison affiché tel quel dans « Notes de Cupsight » sur chacun de ses cafés, à côté de la ligne villes, pays, style ; jamais une source, une date de vérification, un ticket, une décision ni une règle de l'app (tout cela va dans `curation`), jamais la ville, le style ou la fenêtre de repos, déjà affichés. `formerNames` : anciens noms de la maison (« Anciennement … »). `cities` : toutes les villes quand il y en a plusieurs. `notes` reste présent et VIDE sur chaque fiche : les versions de l'app d'avant CUP-537 l'exigent au décodage et le recopiaient dans chaque paquet scanné.",
  "roasters": [
   {
@@ -13,10 +13,11 @@
    "website": "https://www.daturacoffee.com",
    "style": "ultralight",
    "notes": "",
-   "curation": "Ancienne note publique (retirée de l'affichage par CUP-537, 11/10/2026 : redit la ville, le style ou la fenêtre, ou cite une source) : Micro-torréfacteur parisien, ultra clair / radical (moderne) Site : daturacoffee.com, dont la page d'accueil nomme la maison et sa torréfaction, relevé le 12/10/2026, CUP-537.",
-   "restDaysMin": 10,
-   "restDaysMax": 28,
-   "restSource": "inferred"
+   "curation": "Ancienne note publique (retirée de l'affichage par CUP-537, 11/10/2026 : redit la ville, le style ou la fenêtre, ou cite une source) : Micro-torréfacteur parisien, ultra clair / radical (moderne) Site : daturacoffee.com, dont la page d'accueil nomme la maison et sa torréfaction, relevé le 12/10/2026, CUP-537. Fenêtre de repos (CUP-826, 01/12/2026) : publiée, minimum seul. Les paquets impriment « BEST AFTER TWO WEEKS », lu par deux scans indépendants (rest_window_suggestions du 02/10 et du 10/11/2026) ; aucune borne haute imprimée, et le site (accueil, boutique, guide d'extraction, à propos, relus le 01/12/2026) ne dit rien du repos. Remplace la fenêtre inférée 10-28 du style, dont le minimum contredisait le paquet. Fin du pic à 45 j : décision d'Arthur du 01/12/2026, PAS le mot de Datura, prise sur les notes des extractions de Datura dans l'app (2 personnes, 4 cafés, 45 extractions : 7,6 de 14 à 21 j, 7,8 de 22 à 28, 8,4 de 36 à 45, 8,9 de 46 à 60, aucune baisse avant 60 j, notes tardives gonflées par le réglage) ; la règle du minimum seul aurait donné 28 j, jugé trop court.",
+   "restSource": "published",
+   "restDaysMin": 14,
+   "restDaysMax": 45,
+   "restQuote": "BEST AFTER TWO WEEKS"
   },
   {
    "name": "Belleville Brûlerie",
